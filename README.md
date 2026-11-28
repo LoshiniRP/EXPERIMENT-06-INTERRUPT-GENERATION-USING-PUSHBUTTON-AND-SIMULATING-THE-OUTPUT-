@@ -1,12 +1,12 @@
 # EXPERIMENT-06-INTERRUPT-GENERATION-USING-PUSHBUTTON-AND-SIMULATING-THE-OUTPUT
 
-### Aim:
+## Aim:
 To Interface a push button and generate an interrupt , simulate it using an led and simuate it on  proteus 
 
-### Components required:
+## Components required:
 STM32 CUBE IDE, Proteus 8 simulator .
 
-### Theory:
+## Theory:
 
 ARM v7 Core supports multiple great features for handling exceptions and interrupts. Which includes the Nested Vectored Interrupt Controller (NVIC).
 
@@ -44,6 +44,7 @@ Now each of these lines EXTI0-EXTI15 can be used to trigger an interrupt on diff
 ![image](https://user-images.githubusercontent.com/36288975/226189280-ed5dcf1d-dd8d-43ae-815d-491085f4863b.png)
 
 4.select the program name 
+
 ![image](https://user-images.githubusercontent.com/36288975/226189316-09832a30-4d1a-4d4f-b8ad-2dc28f137711.png)
 
 
@@ -88,14 +89,13 @@ https://engineeringxpert.com/wp-content/uploads/2022/04/26.png
 
   
 
-## STM 32 CUBE PROGRAM :
+## STM 32 Cube Program :
 
 
 
 ## Output screen shots of proteus  :
  
  
- ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
  
  
 ## Result :
