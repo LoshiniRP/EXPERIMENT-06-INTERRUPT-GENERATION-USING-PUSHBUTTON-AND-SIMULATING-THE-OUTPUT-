@@ -314,6 +314,9 @@ void assert_failed(uint8_t *file, uint32_t line)
 ## Output screen shots of proteus  :
 <img width="1920" height="1080" alt="Screenshot 2026-11-30 194812" src="https://github.com/user-attachments/assets/63c31ddf-3b0a-4b72-8373-36311a8ab404" />
 
+## Proteus Layout:
+<img width="1026" height="745" alt="image" src="https://github.com/user-attachments/assets/2d214766-82e3-4d27-8ffc-c5c72e55ee2f" />
+
  
 ## Result :
 Interfacing a push button and interrupt genrateion is simulated using proteus 
